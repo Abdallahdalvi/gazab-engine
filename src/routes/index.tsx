@@ -352,30 +352,29 @@ function Home() {
         <div className="g-wrap g-hero-grid">
           <div>
             <span className="g-eyebrow">Marketing · AI · Automation</span>
-            <h1>Make growth simple.</h1>
+            <h1>Turn interest into enquiries.</h1>
             <p className="g-hero-lead">
-              Clear strategy. Strong creative. Useful technology. We connect the pieces that help
-              your business get noticed, win enquiries and work smarter.
+              We create campaigns that bring people to your business, build the pages they land on
+              and connect each enquiry to the team that follows up.
             </p>
             <div className="g-actions">
-              <a className="g-button g-button-primary" href="#services">
-                Explore services <ArrowRight size={18} />
+              <a className="g-button g-button-primary" href="#contact">
+                Start a project <ArrowRight size={18} />
               </a>
               <a className="g-button g-button-secondary" href="#work">
                 See our work <ArrowUpRight size={18} />
               </a>
             </div>
-            <p className="g-hero-footnote">
-              One service or the whole growth system. Built around what you actually need.
-            </p>
           </div>
-          <div className="g-hero-panel">
-            <img
-              className="g-hero-artwork"
-              src="/brand/hero-brand.jpeg"
-              alt="Gazab Ki — Marketing, AI and Automation"
-            />
-          </div>
+          <a className="g-feature-story" href="/case-studies/ubiqedge">
+            <span>Ubiqedge · LinkedIn</span>
+            <strong>3,204</strong>
+            <p>new followers in 275 days</p>
+            <img src="/results/ubiqedge-linkedin-followers-2026-09.jpg" alt="" />
+            <b>
+              Read the case study <ArrowUpRight size={18} />
+            </b>
+          </a>
         </div>
       </section>
 
@@ -396,10 +395,10 @@ function Home() {
           <SectionHeading
             eyebrow="01 / Services"
             title="What we do"
-            copy="Choose a focused service or connect several. We’ll shape the work around your goals, not a generic checklist."
+            copy="Explore the services behind your next campaign, website or workflow."
           />
           <div className="g-service-grid">
-            {services.map((service, index) => {
+            {services.map((service) => {
               const ServiceIcon = service.icon;
               return (
                 <details className="g-service-card" key={service.title}>
@@ -408,15 +407,14 @@ function Home() {
                       <span className="g-service-icon" aria-hidden="true">
                         <ServiceIcon size={26} strokeWidth={1.8} />
                       </span>
-                      <span className="g-card-index">{String(index + 1).padStart(2, "0")}</span>
                     </span>
                     <h3>{service.title}</h3>
-                    <p>{service.summary}</p>
                     <span className="g-card-more">
                       What’s included <span aria-hidden="true">+</span>
                     </span>
                   </summary>
                   <div className="g-service-detail">
+                    <p>{service.summary}</p>
                     <ul>
                       {service.includes.map((item) => (
                         <li key={item}>
